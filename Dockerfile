@@ -11,7 +11,6 @@ LABEL maintainer="thelamer"
 
 # app title
 ENV TITLE=Blender \
-    NO_GAMEPAD=true \
     PIXELFLUX_WAYLAND=true
 
 RUN \
